@@ -1,4 +1,4 @@
-# Zclassic (and BTCP) Parameters
+# Zclassic (and Bitcoin Private) Parameters
 
 ### Genesis Block -
 
@@ -12,7 +12,9 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L75
 
 ### Difficulty Adjustment Algorithm -
 
-Every Block ~ Down 32%, Up 16%
+Digishield V3
+
+Adjusts Every Block; MAX Down 32%, Up 16%
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L46
 
