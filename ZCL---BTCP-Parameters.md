@@ -1,6 +1,7 @@
 ### Genesis Block -
 
 'No taxation without representation...'
+https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L94
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L75
 
