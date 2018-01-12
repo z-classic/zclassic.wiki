@@ -66,7 +66,11 @@ No
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L138
 
-### Other -
+## Other -
+
+**BTCP vs ZCL vs ZEC vs BTC vs BCH vs BTG:**
+
+https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH78M/edit?usp=sharing
 
 **base58Prefixes:**
 
