@@ -1,6 +1,9 @@
 ### Genesis Block -
 
-'No taxation without representation...'
+> No taxation without representation. BTC #437541 - 00000000000000000397f175a94dd3f530b957182eb2a9f7b79a44a94a5e0450'
+
+**Block Hash:** '0x0007104ccda289427919efc39dc9e4d499804b7bebc22df55f8b834301260602'
+
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L94
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L75
