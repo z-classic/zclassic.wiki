@@ -1,3 +1,5 @@
+# Zclassic (and BTCP) Parameters
+
 ### Genesis Block -
 
 > No taxation without representation. BTC #437541 - 00000000000000000397f175a94dd3f530b957182eb2a9f7b79a44a94a5e0450'
@@ -57,3 +59,19 @@ No
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L41
 
 https://github.com/zcash/zcash/commit/b1f699660f0a9f313c282c0a0b376221acf909b7
+
+### Founders' Reward (20% Mining Tax) -
+
+No
+
+https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L138
+
+### Other -
+
+**base58Prefixes:**
+
+https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
+
+**RPC port (8822), VERBYTES, WIF_BYTE:**
+
+https://github.com/heyrhett/electrumx/commit/4e6d1d20d7cbca2e3b18d739e9f6041713a939df
