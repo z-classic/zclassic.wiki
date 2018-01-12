@@ -1,4 +1,4 @@
-# Zclassic 1.0 Guide
+# Zclassic 1.0 User Guide - Getting Started
 
 Welcome! This guide is intended to get you running on the official Zclassic network. Zclassic currently has some limitations: it only officially supports Linux, requires 64-bit, and in some situations requires heavy memory and CPU consumption to create transactions.
 
