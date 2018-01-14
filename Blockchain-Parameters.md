@@ -2,7 +2,7 @@
 
 ### Genesis Block -
 
-> No taxation without representation. BTC #437541 - 00000000000000000397f175a94dd3f530b957182eb2a9f7b79a44a94a5e0450'
+> 'No taxation without representation. BTC #437541 - 00000000000000000397f175a94dd3f530b957182eb2a9f7b79a44a94a5e0450'
 
 **Block Hash:** '0x0007104ccda289427919efc39dc9e4d499804b7bebc22df55f8b834301260602'
 
@@ -20,7 +20,7 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L46
 
 ### Supply -
 
-21,000,000 (divisible into satoshis, e.g. 1/100,000,000ths)
+21,000,000 (divisible into satoshis / 'zatoshis', e.g. 1/100,000,000ths)
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/amount.h#L28
 
@@ -44,7 +44,7 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L65
 
 ### 2-Way Replay Protection -
 
-Yes (Implemented)
+Yes (For BitcoinPrivate) (Implemented)
 
 https://github.com/BTCPrivate/BitcoinPrivate/issues/8
 
