@@ -75,6 +75,9 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L13
 
 https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH78M/edit?usp=sharing
 
+**pchMessageStart ("peermagic"):**
+https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
+
 **base58Prefixes:**
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
