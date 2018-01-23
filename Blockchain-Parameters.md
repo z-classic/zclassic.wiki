@@ -82,6 +82,7 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
 
-**RPC port (8822), VERBYTES, WIF_BYTE:**
+**P2P port: 8033, RPC port: 8023**
+**VERBYTES, WIF_BYTE:**
 
-https://github.com/heyrhett/electrumx/commit/4e6d1d20d7cbca2e3b18d739e9f6041713a939df
+https://github.com/heyrhett/electrumx/commit/e594ca8887267495b9eec22c125015e92c631364
