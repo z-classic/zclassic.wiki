@@ -27,10 +27,12 @@ Our goal of creating a community-based competitor to Zcash has been achieved and
 
 **Mobile Wallet** - Coming Soon
 
+**Peers (`addnode=` entries for `zclassic.conf`)** -
+[https://www.coinexchange.io/network/peers/ZCL](https://www.coinexchange.io/network/peers/ZCL)
+
 **Zcash Specification (Technical Paper)** - [https://raw.githubusercontent.com/zcash/zips/master/protocol/protocol.pdf](https://raw.githubusercontent.com/zcash/zips/master/protocol/protocol.pdf)
 
-
-**BitWasp Marketplace Integration (Status Unknown)** - [https://github.com/Bit-Wasp/BitWasp](https://github.com/Bit-Wasp/BitWasp)
+**BarterDEX by Komodo (Decentralized Exchange w/ZCL)** - [https://github.com/KomodoPlatform/BarterDEX](https://github.com/KomodoPlatform/BarterDEX)
 
 ---
 
