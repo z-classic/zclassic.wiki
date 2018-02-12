@@ -10,6 +10,14 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L94
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L75
 
+### RPC / P2P Ports -
+
+**RPC port:** 8023
+
+**P2P port:** 8033
+
+https://github.com/z-classic/zclassic/blob/master/src/chainparamsbase.cpp#L20
+
 ### Difficulty Adjustment Algorithm -
 
 Digishield V3
@@ -82,7 +90,5 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
 
-**P2P port: 8033, RPC port: 8023**
-**VERBYTES, WIF_BYTE:**
-
+**VERBYTES, WIF_BYTE, Ports:**
 https://github.com/heyrhett/electrumx/commit/e594ca8887267495b9eec22c125015e92c631364
