@@ -79,6 +79,10 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L13
 
 ## Other -
 
+**Zcash Ceremony Params (Sprout Proving Key, Sprout Verifying Key):**
+
+https://github.com/z-classic/zclassic/blob/master/zcutil/fetch-params.sh#L13
+
 **BTCP vs ZCL vs ZEC vs BTC vs BCH vs BTG:**
 
 https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH78M/edit?usp=sharing
