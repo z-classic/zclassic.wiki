@@ -12,9 +12,9 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L75
 
 ### RPC / P2P Ports -
 
-**RPC port:** 8023
+**RPC port:** ZCL - 8023, BTCP - 7932
 
-**P2P port:** 8033
+**P2P port:** ZCL - 8033, BTCP - 7933
 
 https://github.com/z-classic/zclassic/blob/master/src/chainparamsbase.cpp#L20
 
