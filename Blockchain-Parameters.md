@@ -91,8 +91,11 @@ https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 
 **base58Prefixes:**
-
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
+
+**ZMQ Port:***
+28332  
+https://github.com/z-classic/zclassic/blob/master/qa/rpc-tests/zmq_test.py#L27
 
 **VERBYTES, WIF_BYTE, Ports:**
 https://github.com/heyrhett/electrumx/commit/e594ca8887267495b9eec22c125015e92c631364
