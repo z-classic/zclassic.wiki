@@ -93,7 +93,7 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 **base58Prefixes:**
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
 
-**ZMQ Port:***
+**ZMQ Port:**
 28332  
 https://github.com/z-classic/zclassic/blob/master/qa/rpc-tests/zmq_test.py#L27
 
