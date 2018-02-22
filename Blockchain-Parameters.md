@@ -100,7 +100,7 @@ https://github.com/z-classic/zclassic/blob/master/qa/rpc-tests/zmq_test.py#L27
 
 https://github.com/heyrhett/electrumx/commit/e594ca8887267495b9eec22c125015e92c631364
 
-**Min Relay Fee:*
+**Min Relay Fee:**
 
 https://github.com/z-classic/zclassic/blob/master/src/main.h#L64
 
