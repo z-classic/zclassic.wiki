@@ -83,19 +83,33 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L13
 
 https://github.com/z-classic/zclassic/blob/master/zcutil/fetch-params.sh#L13
 
-**BTCP vs ZCL vs ZEC vs BTC vs BCH vs BTG:**
-
-https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH78M/edit?usp=sharing
-
 **pchMessageStart ("peermagic"):**
+
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 
 **base58Prefixes:**
+
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
 
 **ZMQ Port:**
+
 28332  
 https://github.com/z-classic/zclassic/blob/master/qa/rpc-tests/zmq_test.py#L27
 
 **VERBYTES, WIF_BYTE, Ports:**
+
 https://github.com/heyrhett/electrumx/commit/e594ca8887267495b9eec22c125015e92c631364
+
+**Min Relay Fee:*
+
+https://github.com/z-classic/zclassic/blob/master/src/main.h#L64
+
+**Number of blocks for Coinbase (block reward) maturity:**
+
+https://github.com/z-classic/zclassic/blob/master/src/consensus/consensus.h#L20
+
+---
+
+**BTCP vs ZCL vs ZEC vs BTC vs BCH vs BTG:**
+
+https://docs.google.com/spreadsheets/d/1YnwZc9r8SQHoAjEBEjUCsCIOGqEZujoCaK86cUTH78M/edit?usp=sharing
