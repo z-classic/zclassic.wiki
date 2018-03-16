@@ -49,6 +49,9 @@ https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/consensus/consensus
 Equihash
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L65
+
+**Max PoW:** '0x07ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff'
+
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L46
 
 ### 2-Way Replay Protection -
