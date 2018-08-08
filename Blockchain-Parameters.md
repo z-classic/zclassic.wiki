@@ -90,6 +90,14 @@ https://github.com/z-classic/zclassic/blob/master/zcutil/fetch-params.sh#L13
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L56
 
+**Latest/Current PROTOCOL_VERSION:**
+
+ZCL - 170002  
+https://github.com/z-classic/zclassic/blob/master/src/version.h#L12
+
+BTCP - 180004  
+https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/version.h#L12
+
 **base58Prefixes:**
 
 https://github.com/BTCPrivate/BitcoinPrivate/blob/master/src/chainparams.cpp#L103
